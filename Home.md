@@ -1,5 +1,3 @@
-Welcome to the Web-Dev-Alliance wiki!
-
 # Web-Dev-Alliance
 Project 2
 
