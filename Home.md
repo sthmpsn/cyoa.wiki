@@ -15,6 +15,8 @@ Insert Here
 * **API Resources:** https://files.slack.com/files-pri/TDWBB10A0-FFP8JKZCG/download/api_resources.docx
 * **ESLint: Install the extension on VS Code
    * https://eslint.org/
+* **Travis CI (Continuous Integration)
+   * https://travis-ci.com/sthmpsn/Web-Dev-Alliance
 
 
 # Project Roles
