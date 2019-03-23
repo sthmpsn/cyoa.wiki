@@ -31,8 +31,8 @@ Insert Here
    * Good coding standards (indentations, variable names (i.e camelCase))
 
 * **"Gravy"** (Minnesota Nice to haves)
-** Handlebars
-** Authentication
+   * Handlebars
+   * Authentication
 
 
 # Sketch/Design Docs of App
