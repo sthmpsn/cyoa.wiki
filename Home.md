@@ -23,14 +23,14 @@ Insert Here
 * **Database Team:**
 
 # Requirements
-* "Meat and Potatoes" (Requirements - Minimal Viable Product)
+* **"Meat and Potatoes"** (Requirements - Minimal Viable Product)
    * Backed by MySQL
    * Backed by Sequelize or another similar ORM
    * 1 new package that was not discussed
    * Polished Front-End UI
    * Good coding standards (indentations, variable names (i.e camelCase))
 
-* "Gravy" (Minnesota Nice to haves)
+* **"Gravy"** (Minnesota Nice to haves)
 ** Handlebars
 ** Authentication
 
