@@ -13,6 +13,7 @@ Insert Here
   * Font-Awesome
   * Animate
 * **API Resources:** https://files.slack.com/files-pri/TDWBB10A0-FFP8JKZCG/download/api_resources.docx
+* **ESLint: Install the extension on VS Code
 
 
 # Project Roles
