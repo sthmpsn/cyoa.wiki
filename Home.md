@@ -1,8 +1,8 @@
-# Web-Dev-Alliance
+# Choose Your Own Adventure - Boot Camp Edition
 Project 2
 
 # Project Description
-Insert Here
+[Scott to Insert Here]
 
 
 # Resources
