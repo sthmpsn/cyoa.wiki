@@ -21,11 +21,23 @@ Insert Here
 
 
 # Project Roles
+* **Project Manager/Concept**
+   * Scott
+
 * **Front End Team:**
+   * Bryan
+   * Ashlen
 
 * **Back End:**
+  * John
+  * Steve
+  * Scott
+  * Ashlen
 
 * **Database Team:**
+  * John
+  * Steve
+
 
 # Requirements
 * **"Meat and Potatoes"** (Requirements - Minimal Viable Product)
@@ -41,8 +53,7 @@ Insert Here
 
 
 # Sketch/Design Docs of App
-* .\Designs
-
+* ????
 
 # Project Folder Architecture (MVC layout)
 * Coming Soon to a Wiki Near You!
