@@ -38,6 +38,22 @@ Insert Here
   * John
   * Steve
 
+# Technologies & Libraries Used
+* HTML
+* CSS
+* Bootstrap
+* Javascript
+* jQuery
+* Node
+* Express
+* Express-validate
+* Sequelize
+* bcryptjs
+* MySQL
+* Heroku
+* JawsDB
+* [Gadgets used for score and stress here]
+
 
 # Requirements
 * **"Meat and Potatoes"** (Requirements - Minimal Viable Product)
