@@ -52,7 +52,7 @@ Project 2
 * MySQL
 * Heroku
 * JawsDB
-* [Gadgets used for score and stress here]
+* Gauge.js
 
 
 # Requirements
