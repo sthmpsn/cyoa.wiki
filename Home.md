@@ -27,6 +27,7 @@ Project 2
 * **Front End Team:**
    * Bryan
    * Ashlen
+   * Steve
 
 * **Back End:**
   * John
@@ -66,10 +67,3 @@ Project 2
 * **"Gravy"** (Minnesota Nice to haves)
    * Handlebars
    * Authentication
-
-
-# Sketch/Design Docs of App
-* ????
-
-# Project Folder Architecture (MVC layout)
-* Coming Soon to a Wiki Near You!
